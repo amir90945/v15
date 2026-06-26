@@ -1,0 +1,15 @@
+VordexFX PRO Bot v3.13.0
+
+[OK] main.py in package root
+[OK] 181 automated tests
+[OK] 203 application handlers
+[OK] Ruff
+[OK] Bandit application scan
+[OK] Python compileall
+[OK] Offline preflight
+[OK] Application startup/build
+[OK] Schema 15 migration
+[OK] Keyless economic calendar
+[OK] Admin-only full event details and scenario publishing
+[OK] Real API connection diagnostics
+[OK] Simplified public navigation
